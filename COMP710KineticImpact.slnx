@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="COMP710KineticImpact/COMP710KineticImpact.vcxproj" />
+</Solution>
