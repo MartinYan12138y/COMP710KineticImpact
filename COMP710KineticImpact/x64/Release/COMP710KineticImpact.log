@@ -1,0 +1,97 @@
+﻿  APProjectile.cpp
+  AudioManager.cpp
+  Bullet.cpp
+  CollisionManager.cpp
+  EnemyTank.cpp
+  Game.cpp
+  GameObject.cpp
+  HEProjectile.cpp
+  Infantry.cpp
+  LevelManager.cpp
+  main.cpp
+  PlayerTank.cpp
+  Projectile.cpp
+  Scene.cpp
+  Tank.cpp
+  UIManager.cpp
+C:\Users\Yuechen\Desktop\KineticImpact\COMP710KineticImpact\ThirdParty\imgui\backends\imgui_impl_sdl2.h(47,6): error C2011: “ImGui_ImplSDL2_GamepadMode”:“enum”类型重定义
+  (编译源文件“main.cpp”)
+      C:\Users\Yuechen\Desktop\KineticImpact\COMP710KineticImpact\ThirdParty\imgui\imgui_impl_sdl2.h(47,6):
+      参见“ImGui_ImplSDL2_GamepadMode”的声明
+  
+C:\Users\Yuechen\Desktop\KineticImpact\COMP710KineticImpact\ThirdParty\imgui\backends\imgui_impl_sdl2.h(48,141): error C2572: “ImGui_ImplSDL2_SetGamepadMode”: 重定义默认参数 : 参数 1
+  (编译源文件“main.cpp”)
+      C:\Users\Yuechen\Desktop\KineticImpact\COMP710KineticImpact\ThirdParty\imgui\imgui_impl_sdl2.h(48,25):
+      参见“ImGui_ImplSDL2_SetGamepadMode”的声明
+  
+C:\Users\Yuechen\Desktop\KineticImpact\COMP710KineticImpact\ThirdParty\imgui\backends\imgui_impl_sdl2.h(48,178): error C2572: “ImGui_ImplSDL2_SetGamepadMode”: 重定义默认参数 : 参数 2
+  (编译源文件“main.cpp”)
+      C:\Users\Yuechen\Desktop\KineticImpact\COMP710KineticImpact\ThirdParty\imgui\imgui_impl_sdl2.h(48,25):
+      参见“ImGui_ImplSDL2_SetGamepadMode”的声明
+  
+C:\Users\Yuechen\Desktop\KineticImpact\COMP710KineticImpact\ThirdParty\imgui\backends\imgui_impl_sdl2.h(54,6): error C2011: “ImGui_ImplSDL2_MouseCaptureMode”:“enum”类型重定义
+  (编译源文件“main.cpp”)
+      C:\Users\Yuechen\Desktop\KineticImpact\COMP710KineticImpact\ThirdParty\imgui\imgui_impl_sdl2.h(54,6):
+      参见“ImGui_ImplSDL2_MouseCaptureMode”的声明
+  
+C:\Users\Yuechen\Desktop\KineticImpact\COMP710KineticImpact\ThirdParty\imgui\backends\imgui_impl_opengl3.h(34,75): error C2572: “ImGui_ImplOpenGL3_Init”: 重定义默认参数 : 参数 1
+  (编译源文件“main.cpp”)
+      C:\Users\Yuechen\Desktop\KineticImpact\COMP710KineticImpact\ThirdParty\imgui\imgui_impl_opengl3.h(34,25):
+      参见“ImGui_ImplOpenGL3_Init”的声明
+  
+  imgui.cpp
+  imgui_draw.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  正在编译...
+  imgui_impl_sdl2.cpp
+  imgui_impl_opengl3.cpp
+C:\Users\Yuechen\Desktop\KineticImpact\COMP710KineticImpact\ThirdParty\imgui\imgui_impl_opengl3.cpp(183,10): error C1083: 无法打开包括文件: “imgui_impl_opengl3_loader.h”: No such file or directory
+  b2_broad_phase.cpp
+  b2_chain_shape.cpp
+  b2_circle_shape.cpp
+  b2_collide_circle.cpp
+  b2_collide_edge.cpp
+  b2_collide_polygon.cpp
+  b2_collision.cpp
+  b2_distance.cpp
+  b2_dynamic_tree.cpp
+  b2_edge_shape.cpp
+  b2_polygon_shape.cpp
+  b2_time_of_impact.cpp
+  b2_block_allocator.cpp
+  b2_draw.cpp
+  b2_math.cpp
+  b2_settings.cpp
+  b2_stack_allocator.cpp
+  b2_timer.cpp
+  正在编译...
+  b2_body.cpp
+  b2_chain_circle_contact.cpp
+  b2_chain_polygon_contact.cpp
+  b2_circle_contact.cpp
+  b2_contact.cpp
+  b2_contact_manager.cpp
+  b2_contact_solver.cpp
+  b2_distance_joint.cpp
+  b2_edge_circle_contact.cpp
+  b2_edge_polygon_contact.cpp
+  b2_fixture.cpp
+  b2_friction_joint.cpp
+  b2_gear_joint.cpp
+  b2_island.cpp
+C:\Users\Yuechen\Desktop\KineticImpact\COMP710KineticImpact\ThirdParty\box2d\src\dynamics\b2_island.cpp(33,10): error C1083: 无法打开包括文件: “dynamics/b2_contact_solver.h”: No such file or directory
+  b2_joint.cpp
+  b2_motor_joint.cpp
+  b2_mouse_joint.cpp
+  b2_polygon_circle_contact.cpp
+  b2_polygon_contact.cpp
+  b2_prismatic_joint.cpp
+  正在编译...
+  b2_pulley_joint.cpp
+  b2_revolute_joint.cpp
+  b2_weld_joint.cpp
+  b2_wheel_joint.cpp
+  b2_world.cpp
+  b2_world_callbacks.cpp
+  b2_rope.cpp

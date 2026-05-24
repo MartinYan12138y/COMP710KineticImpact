@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="COMP710KineticImpact/COMP710KineticImpact.vcxproj" />
+  <Project Path="COMP710KineticImpact/COMP710KineticImpact.vcxproj" Id="b4f93928-c5fd-42da-84fa-916d6dcf5782" />
 </Solution>
